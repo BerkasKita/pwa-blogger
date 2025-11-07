@@ -1,0 +1,21 @@
+{
+  "name": "Belajar PWA",
+  "short_name": "Rasgane",
+  "start_url": "/?utm_source=homescreen",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#000000",
+  "description": "Deskripsi singkat tentang blog Anda.",
+  "icons": [
+    {
+      "src": "URL_ICON_UKURAN_192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "URL_ICON_UKURAN_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
