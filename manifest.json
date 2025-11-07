@@ -8,16 +8,17 @@
   "description": "Deskripsi singkat tentang blog Anda.",
   "icons": [
     {
-      "src": "https://www.rasgane.com/favicon.ico",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhimTh1sO7-bbE_3C15eXiMEmbt2uxfOAphzPNKlbONBj85_NZ3_PwnVUOjAFqyt8EBBwK7IJyjKCYgFVmFH2nRib2HcY48f_IPvIqFLPTKbXK6WTp_KTzJ1WQOy8FDMYkKfAh803wbtcBXLlQmrHYEJTgRp79pwRGMx4z3gZkzB6JdArBLTSKTyiXscpg/s192/Rasgane%20Logo%202%20V2.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://www.rasgane.com/favicon.ico",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhimTh1sO7-bbE_3C15eXiMEmbt2uxfOAphzPNKlbONBj85_NZ3_PwnVUOjAFqyt8EBBwK7IJyjKCYgFVmFH2nRib2HcY48f_IPvIqFLPTKbXK6WTp_KTzJ1WQOy8FDMYkKfAh803wbtcBXLlQmrHYEJTgRp79pwRGMx4z3gZkzB6JdArBLTSKTyiXscpg/s520/Rasgane%20Logo%202%20V2.png",
       "sizes": "512x512",
       "type": "image/png"
     }
   ]
 
 }
+
 
