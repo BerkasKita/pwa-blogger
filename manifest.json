@@ -8,15 +8,16 @@
   "description": "Deskripsi singkat tentang blog Anda.",
   "icons": [
     {
-      "src": "URL_ICON_UKURAN_192x192.png",
+      "src": "https://www.rasgane.com/favicon.ico",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "URL_ICON_UKURAN_512x512.png",
+      "src": "https://www.rasgane.com/favicon.ico",
       "sizes": "512x512",
       "type": "image/png"
     }
   ]
 
 }
+
